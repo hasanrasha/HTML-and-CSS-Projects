@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academy Cinemas</title>
+    <!--BOOTSTRAP CSS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <!--CUSTOM CSS-->
+    <link href="css/custom.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--BOOTSTRAP JAVASCRIPT-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#home">Academy Cinemas</a>
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Now Playing
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#ben-hur">Ben Hur</a></li>
+                <li><a class="dropdown-item" href="#stood-still">The Day the Earth Stood Still</a></li>
+                <li><a class="dropdown-item" href="#vertigo">Vertigo</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tickets">Tickets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="cinema-hero container text-center" id="home">
+        <img class="img-fluid cinema-logo" src="images/logo.png" alt="Academy Cinemas">
+      </header>
+
+      <section class="container cinema-section" id="now-playing" aria-labelledby="now-playing-heading">
+        <h1 id="now-playing-heading">Now Playing</h1>
+        <article class="row g-4 align-items-stretch justify-content-center movie-row" id="ben-hur">
+          <div class="col-12 col-lg-5">
+            <img class="img-fluid movie-poster" src="images/ben-hur.jpg" alt="Ben Hur poster">
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="card h-100">
+              <div class="card-body">
+                <h2 class="card-title">Ben Hur</h2>
+                <p class="lead">After a Jewish prince is betrayed and sent into slavery by a Roman friend in 1st-century Jerusalem, he regains his freedom and comes back for revenge.</p>
+                <p><strong>Director:</strong> William Wyler<br>
+                  <strong>Starring:</strong> Charlton Heston | Jack Hawkins | Stephen Boyd</p>
+                <img class="movie-rating" src="images/four-and-half-stars.png" alt="4.5 out of 5 stars">
+                <hr>
+                <h3 class="h5">Showtimes</h3>
+                <div class="d-flex flex-wrap gap-2">
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="12:00 PM" aria-label="Ben Hur at 12:00 PM">12:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="1:30 PM" aria-label="Ben Hur at 1:30 PM">1:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="3:00 PM" aria-label="Ben Hur at 3:00 PM">3:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="5:30 PM" aria-label="Ben Hur at 5:30 PM">5:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="7:00 PM" aria-label="Ben Hur at 7:00 PM">7:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="ben-hur" data-showtime="9:30 PM" aria-label="Ben Hur at 9:30 PM">9:30 PM</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="row g-4 align-items-stretch justify-content-center movie-row" id="stood-still">
+          <div class="col-12 col-lg-5">
+            <img class="img-fluid movie-poster" src="images/earth-stood-still.jpg" alt="The Day the Earth Stood Still poster">
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="card h-100">
+              <div class="card-body">
+                <h2 class="card-title">The Day the Earth Stood Still</h2>
+                <p class="lead">An alien lands in Washington, D.C. and tells the people of Earth that they must live peacefully or be destroyed as a danger to other planets.</p>
+                <p><strong>Director:</strong> Robert Wise<br>
+                  <strong>Starring:</strong> Michael Rennie | Patricia Neal | Hugh Marlowe</p>
+                <img class="movie-rating" src="images/four-stars.png" alt="4 out of 5 stars">
+                <hr>
+                <h3 class="h5">Showtimes</h3>
+                <div class="d-flex flex-wrap gap-2">
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="12:00 PM" aria-label="The Day the Earth Stood Still at 12:00 PM">12:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="1:30 PM" aria-label="The Day the Earth Stood Still at 1:30 PM">1:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="3:00 PM" aria-label="The Day the Earth Stood Still at 3:00 PM">3:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="5:30 PM" aria-label="The Day the Earth Stood Still at 5:30 PM">5:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="7:00 PM" aria-label="The Day the Earth Stood Still at 7:00 PM">7:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="stood-still" data-showtime="9:30 PM" aria-label="The Day the Earth Stood Still at 9:30 PM">9:30 PM</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="row g-4 align-items-stretch justify-content-center movie-row" id="vertigo">
+          <div class="col-12 col-lg-5">
+            <img class="img-fluid movie-poster" src="images/vertigo.jpg" alt="Vertigo poster">
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="card h-100">
+              <div class="card-body">
+                <h2 class="card-title">Vertigo</h2>
+                <p class="lead">A former San Francisco police detective juggles wrestling with his personal demons and becoming obsessed with the hauntingly beautiful woman he has been hired to trail, who may be deeply disturbed.</p>
+                <p><strong>Director:</strong> Alfred Hitchcock<br>
+                  <strong>Starring:</strong> James Stewart | Kim Novak | Barbara Bel Geddes</p>
+                <img class="movie-rating" src="images/four-and-half-stars.png" alt="4.5 out of 5 stars">
+                <hr>
+                <h3 class="h5">Showtimes</h3>
+                <div class="d-flex flex-wrap gap-2">
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="12:00 PM" aria-label="Vertigo at 12:00 PM">12:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="1:30 PM" aria-label="Vertigo at 1:30 PM">1:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="3:00 PM" aria-label="Vertigo at 3:00 PM">3:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="5:30 PM" aria-label="Vertigo at 5:30 PM">5:30 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="7:00 PM" aria-label="Vertigo at 7:00 PM">7:00 PM</a>
+                  <a class="btn showtime-btn" href="#tickets" data-movie="vertigo" data-showtime="9:30 PM" aria-label="Vertigo at 9:30 PM">9:30 PM</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="container cinema-section" id="tickets" aria-labelledby="tickets-heading">
+        <h2 class="section-heading" id="tickets-heading">Tickets</h2>
+        <form id="ticket-form">
+          <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card h-100 ticket-card">
+                <div class="card-body">
+                  <label for="movie" class="card-title form-label">Please select a movie</label>
+                  <select id="movie" name="movie" class="form-select" required>
+                    <option value="" selected disabled>Select movie</option>
+                    <option value="ben-hur">Ben Hur</option>
+                    <option value="stood-still">The Day the Earth Stood Still</option>
+                    <option value="vertigo">Vertigo</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 ticket-card">
+                <div class="card-body">
+                  <label for="showtime" class="card-title form-label">Please select a show time</label>
+                  <select id="showtime" name="showtime" class="form-select" required>
+                    <option value="" selected disabled>Select time</option>
+                    <option>12:00 PM</option>
+                    <option>1:30 PM</option>
+                    <option>3:00 PM</option>
+                    <option>5:30 PM</option>
+                    <option>7:00 PM</option>
+                    <option>9:30 PM</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 ticket-card">
+                <div class="card-body">
+                  <label for="quantity" class="card-title form-label">Please select number of tickets</label>
+                  <input id="quantity" name="quantity" class="form-control mx-auto" type="number" min="1" step="1" value="1" required>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="btn yellow-btn" type="submit">Buy Tickets</button>
+          <p class="form-status" id="ticket-status" role="status" hidden></p>
+        </form>
+      </section>
+
+      <section class="container cinema-section" id="contact" aria-labelledby="contact-heading">
+        <h2 class="section-heading" id="contact-heading">Contact</h2>
+        <form class="card contact-card mx-auto" id="contact-form">
+          <div class="card-body">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="visually-hidden" for="first-name">First Name</label>
+                <input type="text" class="form-control" id="first-name" name="first-name" placeholder="First Name" autocomplete="given-name" required>
+              </div>
+              <div class="col-sm-6">
+                <label class="visually-hidden" for="last-name">Last Name</label>
+                <input type="text" class="form-control" id="last-name" name="last-name" placeholder="Last Name" autocomplete="family-name" required>
+              </div>
+              <div class="col-12">
+                <label class="visually-hidden" for="email">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="Email" autocomplete="email" required>
+              </div>
+              <div class="col-12">
+                <label class="visually-hidden" for="message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="3" placeholder="Type Message" required></textarea>
+              </div>
+            </div>
+            <div class="text-end">
+              <button class="btn yellow-btn mb-0" type="submit">Submit</button>
+            </div>
+            <p class="mt-3 mb-0" id="contact-status" role="status" hidden></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="cinema-footer container-fluid">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 py-3">
+        <p class="mb-0">&copy; Academy Cinemas</p>
+        <a href="#home"><img class="footer-logo" src="images/logo.png" alt="Academy Cinemas home"></a>
+        <ul class="nav">
+          <li class="nav-item"><a href="#now-playing" class="nav-link px-2">Now Playing</a></li>
+          <li class="nav-item"><a href="#tickets" class="nav-link px-2">Tickets</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link px-2">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const movie = document.querySelector('#movie');
+      const showtime = document.querySelector('#showtime');
+      const ticketStatus = document.querySelector('#ticket-status');
+
+      document.querySelectorAll('.showtime-btn').forEach((link) => {
+        link.addEventListener('click', () => {
+          movie.value = link.dataset.movie;
+          showtime.value = link.dataset.showtime;
+          ticketStatus.hidden = true;
+        });
+      });
+
+      document.querySelector('#ticket-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        const quantity = document.querySelector('#quantity').value;
+        const title = movie.selectedOptions[0].textContent;
+        ticketStatus.textContent = `Demo selection: ${quantity} for ${title} at ${showtime.value}. No purchase was made.`;
+        ticketStatus.hidden = false;
+      });
+
+      document.querySelector('#contact-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        const status = document.querySelector('#contact-status');
+        status.textContent = 'Demo form: your message was not sent.';
+        status.hidden = false;
+      });
+    </script>
+
+  </body>
+</html>

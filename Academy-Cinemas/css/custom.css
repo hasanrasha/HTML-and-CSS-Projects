@@ -1,0 +1,246 @@
+/*Font Passion One from fonts.google.com*/
+@import url('https://fonts.googleapis.com/css2?family=Passion+One&display=swap');
+
+/*Creates global CSS variables that can be reused
+throughout the file*/
+:root{
+    --main-color: rgb(126, 133, 130);
+    --main-color-accent: rgb(237, 192, 3);
+    --main-color-transparent: rgba(126, 133, 130, 0.8);
+    --secondary-color: rgba(128, 0, 0, 0.9);
+    --accent-color: rgb(36, 36, 36);
+    --accent-text-color: rgb(255, 255, 255);
+    --main-font-family: 'Passion One', cursive;
+}
+
+body{
+    background-image: url(../images/theater-curtains.jpg);
+}
+
+/*NAVBAR*/
+
+.navbar{
+    background-color: var(--secondary-color);
+    border-bottom: 5px solid rgb(98, 0, 0);
+}
+
+/*Affects the title in the navbar Academy Cinemas*/
+.navbar-brand{
+    color: var(--main-color-accent);
+    font-family: var(--main-font-family);
+    font-size: 45px;
+    padding-left: 30px;
+}
+
+html {
+    scroll-padding-top: 110px;
+}
+
+body {
+    background-color: var(--accent-color);
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+}
+
+.navbar {
+    min-height: 100px;
+    --bs-navbar-color: var(--main-color-accent);
+    --bs-navbar-hover-color: var(--accent-text-color);
+    --bs-navbar-active-color: var(--accent-text-color);
+    --bs-navbar-brand-hover-color: var(--accent-text-color);
+}
+
+.navbar .nav-link,
+.navbar .dropdown-item {
+    font-family: var(--main-font-family);
+    font-size: 1.25rem;
+}
+
+.navbar .navbar-toggler {
+    border-color: var(--main-color-accent);
+}
+
+.navbar .navbar-toggler-icon {
+    filter: invert(85%) sepia(84%) saturate(1700%) hue-rotate(352deg);
+}
+
+.navbar .dropdown-menu {
+    --bs-dropdown-bg: var(--main-color);
+    --bs-dropdown-link-color: var(--accent-color);
+    --bs-dropdown-link-hover-bg: var(--main-color-accent);
+    --bs-dropdown-link-hover-color: var(--accent-color);
+    --bs-dropdown-padding-y: 0;
+    text-align: center;
+}
+
+.navbar .dropdown-item {
+    white-space: normal;
+}
+
+.navbar .dropdown-menu li + li {
+    border-top: 1px solid var(--accent-color);
+}
+
+.cinema-hero {
+    padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.cinema-logo {
+    width: min(100%, 760px);
+}
+
+.cinema-section {
+    padding-top: 2rem;
+    padding-bottom: clamp(2rem, 6vw, 5rem);
+}
+
+.cinema-section h1,
+.section-heading {
+    color: var(--main-color-accent);
+    font: clamp(3.125rem, 8vw, 6.25rem)/1 var(--main-font-family);
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+.movie-row + .movie-row {
+    margin-top: 2.5rem;
+}
+
+.movie-poster {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+}
+
+.card {
+    border: 3px solid var(--main-color);
+}
+
+.card-title,
+.movie-row h3 {
+    font-family: var(--main-font-family);
+}
+
+.movie-rating {
+    width: min(10rem, 100%);
+    height: auto;
+}
+
+.showtime-btn {
+    background-color: var(--main-color);
+    color: #151515;
+    font-family: var(--main-font-family);
+}
+
+.showtime-btn:hover,
+.showtime-btn:focus-visible {
+    background-color: var(--main-color-accent);
+    color: var(--accent-color);
+}
+
+.ticket-card {
+    text-align: center;
+}
+
+.ticket-card .card-body,
+.contact-card .card-body {
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.ticket-card .form-label {
+    font-size: 1.4rem;
+}
+
+#quantity {
+    max-width: 6rem;
+}
+
+.form-select,
+.form-control {
+    border: 2px solid var(--main-color);
+}
+
+.form-select:focus,
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 .25rem var(--main-color-transparent);
+}
+
+.yellow-btn {
+    background-color: var(--main-color-accent);
+    color: var(--accent-color);
+    border-radius: 40px;
+    font: 1.5rem/1 var(--main-font-family);
+    padding: .85rem 1.4rem;
+    margin-block: 1.25rem 2rem;
+}
+
+.yellow-btn:hover,
+.yellow-btn:focus-visible {
+    background-color: var(--secondary-color);
+    color: var(--accent-text-color);
+}
+
+.contact-card {
+    max-width: 740px;
+}
+
+.form-status {
+    width: fit-content;
+    background-color: var(--accent-color);
+    color: var(--accent-text-color);
+    border-radius: .25rem;
+    padding: .75rem 1rem;
+}
+
+.cinema-footer {
+    background-color: rgba(0, 0, 0, .8);
+    border-top: 5px solid var(--main-color);
+    color: var(--accent-text-color);
+    font: 1.25rem var(--main-font-family);
+}
+
+.cinema-footer .nav-link {
+    color: var(--main-color-accent);
+}
+
+.cinema-footer .nav-link:hover,
+.cinema-footer .nav-link:focus-visible {
+    color: var(--accent-text-color);
+}
+
+.footer-logo {
+    display: block;
+    width: 100px;
+    height: auto;
+}
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-collapse {
+        margin-top: .5rem;
+        border-top: 2px solid rgb(98, 0, 0);
+    }
+
+    .navbar .dropdown-menu {
+        text-align: left;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .navbar .navbar-brand {
+        font-size: clamp(1.65rem, 8vw, 2.25rem);
+        padding-left: 0;
+        margin-right: .25rem;
+    }
+
+    .cinema-footer > div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cinema-footer .nav {
+        justify-content: center;
+    }
+}
